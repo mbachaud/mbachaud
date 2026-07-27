@@ -19,7 +19,7 @@ issues I file against my own flagship features when the measurements falsify the
 
 | Tier | Repo | What it is |
 |------|------|-----------|
-| 🚩 **Flagship** | [Cymatix Context](https://github.com/mbachaud/Cymatix-Context) | Local-first, model-free context/retrieval engine for LLM agents. Shipped Python package; CLI + HTTP + MCP; ~3,400 tests; reproducible benchmark receipts. |
+| 🚩 **Flagship** | [Cymatix Context](https://github.com/mbachaud/Cymatix-Context) | Local-first context/retrieval engine for LLM agents — no LLM call on the retrieval path. Shipped Python package; CLI + HTTP + MCP; ~3,400 tests; reproducible benchmark receipts. |
 | 🔧 **Operational tooling** | [ScoreRift](https://github.com/mbachaud/scorerift) | Dual-layer audit: automated scoring + manual grading + reconciliation. The product isn't the score — it's watching the gap between them. |
 | 🏗️ **Applied-architecture demos** | [DriftWatch](https://github.com/mbachaud/DriftWatch), [BookKeeper](https://github.com/mbachaud/BookKeeper) | Reference architectures — SOC 2 draft-generation assist, and a double-entry ledger core. Architecture samples, not certified/production products. |
 | 🧪 **AI-development laboratory** | [BigEd](https://github.com/mbachaud/BigEd) | Explicitly *not a product* — a lab for local-first multi-agent orchestration on ~11 GB VRAM edge hardware, file-based handoffs, HITL gates. |
