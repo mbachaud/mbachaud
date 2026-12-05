@@ -25,4 +25,3 @@ and regressions are documented in the issue trackers.
 
 ### Elsewhere
 [Substack](https://substack.com/@mbachaud) · [LinkedIn](www.linkedin.com/in/max-bachaud-495334b1)
-https://github.com/mbachaud/Cymatix-Context
